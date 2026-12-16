@@ -347,3 +347,7 @@ docs
 
 # Ignore the ltex files
 ltex.*
+
+# Environment Variables
+.env
+.env.*
