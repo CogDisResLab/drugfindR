@@ -983,7 +983,7 @@ sessionInfo()
 #> [1] stats     graphics  grDevices utils     datasets  methods   base     
 #> 
 #> other attached packages:
-#> [1] purrr_1.2.2      tidyr_1.3.2      ggplot2_4.0.5    dplyr_1.2.1     
+#> [1] purrr_1.3.0      tidyr_1.3.2      ggplot2_4.0.5    dplyr_1.2.1     
 #> [5] drugfindR_1.0.0  BiocStyle_2.40.0
 #> 
 #> loaded via a namespace (and not attached):
@@ -996,12 +996,12 @@ sessionInfo()
 #> [19] cli_3.6.6           rlang_1.3.0         withr_3.0.3        
 #> [22] cachem_1.1.0        yaml_2.3.12         otel_0.3.0         
 #> [25] tools_4.6.2         tzdb_0.5.0          BiocGenerics_0.58.1
-#> [28] curl_8.2.0          vctrs_0.7.3         R6_2.6.1           
+#> [28] curl_8.3.0          vctrs_0.7.4         R6_2.6.1           
 #> [31] stats4_4.6.2        lifecycle_1.0.5     stringr_1.6.0      
 #> [34] S4Vectors_0.50.3    fs_2.1.0            htmlwidgets_1.6.4  
-#> [37] ragg_1.5.2          pkgconfig_2.0.3     desc_1.4.3         
+#> [37] ragg_1.6.0          pkgconfig_2.0.3     desc_1.4.3         
 #> [40] pkgdown_2.2.1       pillar_1.11.1       bslib_0.12.0       
-#> [43] gtable_0.3.6        glue_1.8.1          systemfonts_1.3.5  
+#> [43] gtable_0.3.6        glue_1.8.1          systemfonts_1.3.6  
 #> [46] xfun_0.63           tibble_3.3.1        tidyselect_1.2.1   
 #> [49] knitr_1.52          farver_2.1.2        htmltools_0.5.9    
 #> [52] rmarkdown_2.32      readr_2.2.0         compiler_4.6.2     

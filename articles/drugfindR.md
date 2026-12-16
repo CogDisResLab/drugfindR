@@ -8,7 +8,7 @@ library(tidyverse)
 #> ✔ forcats   1.0.1     ✔ stringr   1.6.0
 #> ✔ ggplot2   4.0.5     ✔ tibble    3.3.1
 #> ✔ lubridate 1.9.5     ✔ tidyr     1.3.2
-#> ✔ purrr     1.2.2     
+#> ✔ purrr     1.3.0     
 #> ── Conflicts ────────────────────────────────────────── tidyverse_conflicts() ──
 #> ✖ dplyr::filter() masks stats::filter()
 #> ✖ dplyr::lag()    masks stats::lag()
@@ -482,7 +482,7 @@ devtools::session_info()
 #>  collate  C.UTF-8
 #>  ctype    C.UTF-8
 #>  tz       UTC
-#>  date     2026-12-06
+#>  date     2026-12-16
 #>  pandoc   3.8.3 @ /opt/hostedtoolcache/pandoc/3.8.3/x64/ (via rmarkdown)
 #>  quarto   NA
 #> 
@@ -498,13 +498,13 @@ devtools::session_info()
 #>  cachem         1.1.0   2024-05-16 [1] RSPM
 #>  cli            3.6.6   2026-04-09 [1] RSPM
 #>  crayon         1.5.3   2024-06-20 [1] RSPM
-#>  curl           8.2.0   2026-11-23 [1] RSPM
+#>  curl           8.3.0   2026-12-11 [1] RSPM
 #>  desc           1.4.3   2023-12-10 [1] RSPM
 #>  devtools       2.5.2   2026-04-30 [1] RSPM
 #>  DFplyr         1.6.0   2026-04-28 [1] Bioconduc~
 #>  digest         0.6.39  2025-11-19 [1] RSPM
 #>  dplyr        * 1.2.1   2026-04-03 [1] RSPM
-#>  drugfindR    * 1.0.0   2026-12-06 [1] local
+#>  drugfindR    * 1.0.0   2026-12-16 [1] local
 #>  ellipsis       0.3.3   2026-04-04 [1] RSPM
 #>  evaluate       1.0.5   2025-08-27 [1] RSPM
 #>  farver         2.1.2   2024-05-13 [1] RSPM
@@ -532,9 +532,9 @@ devtools::session_info()
 #>  pkgconfig      2.0.3   2019-09-22 [1] RSPM
 #>  pkgdown        2.2.1   2026-07-07 [1] any (@2.2.1)
 #>  pkgload        1.5.3   2026-06-15 [1] RSPM
-#>  purrr        * 1.2.2   2026-04-10 [1] RSPM
+#>  purrr        * 1.3.0   2026-12-15 [1] RSPM
 #>  R6             2.6.1   2025-02-15 [1] RSPM
-#>  ragg           1.5.2   2026-03-23 [1] RSPM
+#>  ragg           1.6.0   2026-12-09 [1] RSPM
 #>  RColorBrewer   1.1-3   2022-04-03 [1] RSPM
 #>  readr        * 2.2.0   2026-02-19 [1] RSPM
 #>  rlang          1.3.0   2026-07-05 [1] RSPM
@@ -546,7 +546,7 @@ devtools::session_info()
 #>  sessioninfo    1.2.4   2026-06-04 [1] RSPM
 #>  stringi        1.8.9   2026-08-04 [1] RSPM
 #>  stringr      * 1.6.0   2025-11-04 [1] RSPM
-#>  systemfonts    1.3.5   2026-12-03 [1] RSPM
+#>  systemfonts    1.3.6   2026-12-10 [1] RSPM
 #>  textshaping    1.1.0   2026-11-20 [1] RSPM
 #>  tibble       * 3.3.1   2026-01-11 [1] RSPM
 #>  tidyr        * 1.3.2   2025-12-19 [1] RSPM
@@ -555,7 +555,7 @@ devtools::session_info()
 #>  timechange     0.4.0   2026-01-29 [1] RSPM
 #>  tzdb           0.5.0   2025-03-15 [1] RSPM
 #>  usethis        3.2.2   2026-09-10 [1] RSPM
-#>  vctrs          0.7.3   2026-04-11 [1] RSPM
+#>  vctrs          0.7.4   2026-12-10 [1] RSPM
 #>  vroom          1.7.1   2026-03-31 [1] RSPM
 #>  withr          3.0.3   2026-06-19 [1] RSPM
 #>  xfun           0.63    2026-11-30 [1] RSPM
