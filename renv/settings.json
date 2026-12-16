@@ -1,7 +1,9 @@
 {
-  "bioconductor.version": "3.22",
+  "bioconductor.enabled": true,
+  "bioconductor.version": "3.24",
   "external.libraries": [],
   "ignored.packages": [],
+  "lockfile.sanitize": true,
   "package.dependency.fields": [
     "Imports",
     "Depends",
