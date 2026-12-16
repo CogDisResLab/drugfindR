@@ -344,3 +344,6 @@ tests/*.json
 # Unignore the inst/scripts/ directory
 !inst/scripts/
 docs
+
+# Ignore the ltex files
+ltex.*
