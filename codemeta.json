@@ -24,10 +24,7 @@
   "author": [
     {
       "@type": "Person",
-      "givenName": [
-        "Ali",
-        "Sajid"
-      ],
+      "givenName": ["Ali", "Sajid"],
       "familyName": "Imami",
       "email": "Ali.Sajid.Imami@gmail.com",
       "@id": "https://orcid.org/0000-0003-3684-3539"
@@ -41,10 +38,7 @@
     },
     {
       "@type": "Person",
-      "givenName": [
-        "Justin",
-        "Fortune"
-      ],
+      "givenName": ["Justin", "Fortune"],
       "familyName": "Creeden",
       "email": "Justin.Creeden@rockets.utoledo.edu",
       "@id": "https://orcid.org/0000-0003-3123-8401"
@@ -53,10 +47,7 @@
   "contributor": [
     {
       "@type": "Person",
-      "givenName": [
-        "Robert",
-        "Erne"
-      ],
+      "givenName": ["Robert", "Erne"],
       "familyName": "McCullumsmith",
       "email": "Robert.McCullumsmith@utoledo.edu",
       "@id": "https://orcid.org/0000-0001-6921-7150"
@@ -65,10 +56,7 @@
   "funder": [
     {
       "@type": "Person",
-      "givenName": [
-        "Robert",
-        "Erne"
-      ],
+      "givenName": ["Robert", "Erne"],
       "familyName": "McCullumsmith",
       "email": "Robert.McCullumsmith@utoledo.edu",
       "@id": "https://orcid.org/0000-0001-6921-7150"
@@ -77,10 +65,7 @@
   "maintainer": [
     {
       "@type": "Person",
-      "givenName": [
-        "Ali",
-        "Sajid"
-      ],
+      "givenName": ["Ali", "Sajid"],
       "familyName": "Imami",
       "email": "Ali.Sajid.Imami@gmail.com",
       "@id": "https://orcid.org/0000-0003-3684-3539"
@@ -146,6 +131,18 @@
         "url": "https://cran.r-project.org"
       },
       "sameAs": "https://CRAN.R-project.org/package=devtools"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "identifier": "ggplot2",
+      "name": "ggplot2",
+      "provider": {
+        "@id": "https://cran.r-project.org",
+        "@type": "Organization",
+        "name": "Comprehensive R Archive Network (CRAN)",
+        "url": "https://cran.r-project.org"
+      },
+      "sameAs": "https://CRAN.R-project.org/package=ggplot2"
     },
     {
       "@type": "SoftwareApplication",
@@ -219,6 +216,18 @@
         "url": "https://cran.r-project.org"
       },
       "sameAs": "https://CRAN.R-project.org/package=testthat"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "identifier": "tidyr",
+      "name": "tidyr",
+      "provider": {
+        "@id": "https://cran.r-project.org",
+        "@type": "Organization",
+        "name": "Comprehensive R Archive Network (CRAN)",
+        "url": "https://cran.r-project.org"
+      },
+      "sameAs": "https://CRAN.R-project.org/package=tidyr"
     },
     {
       "@type": "SoftwareApplication",

@@ -10,6 +10,7 @@
 ^R\.new$
 ^\.Rproj\.user$
 ^\.cz\.toml$
+^\.env$
 ^\.github$
 ^\.markdownlint\.json$
 ^\.markdownlintignore$
@@ -37,4 +38,3 @@
 ^test\.tsv$
 ^tests\.new$
 ^utilities$
-^\.env$
