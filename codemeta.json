@@ -8,20 +8,23 @@
   "codeRepository": "https://github.com/CogDisResLab/drugfindR",
   "issueTracker": "https://github.com/CogDisResLab/drugfindR/issues",
   "license": "https://spdx.org/licenses/GPL-3.0",
-  "version": "0.99.2534",
+  "version": "0.99.2561",
   "programmingLanguage": {
     "@type": "ComputerLanguage",
     "name": "R",
     "url": "https://r-project.org"
   },
-  "runtimePlatform": "R version 4.5.2 (2025-10-31)",
+  "runtimePlatform": "R version 4.6.2 (2026-10-29)",
+  "provider": {
+    "@id": "https://www.bioconductor.org",
+    "@type": "Organization",
+    "name": "Bioconductor",
+    "url": "https://www.bioconductor.org"
+  },
   "author": [
     {
       "@type": "Person",
-      "givenName": [
-        "Ali",
-        "Sajid"
-      ],
+      "givenName": ["Ali", "Sajid"],
       "familyName": "Imami",
       "email": "Ali.Sajid.Imami@gmail.com",
       "@id": "https://orcid.org/0000-0003-3684-3539"
@@ -35,10 +38,7 @@
     },
     {
       "@type": "Person",
-      "givenName": [
-        "Justin",
-        "Fortune"
-      ],
+      "givenName": ["Justin", "Fortune"],
       "familyName": "Creeden",
       "email": "Justin.Creeden@rockets.utoledo.edu",
       "@id": "https://orcid.org/0000-0003-3123-8401"
@@ -47,10 +47,7 @@
   "contributor": [
     {
       "@type": "Person",
-      "givenName": [
-        "Robert",
-        "Erne"
-      ],
+      "givenName": ["Robert", "Erne"],
       "familyName": "McCullumsmith",
       "email": "Robert.McCullumsmith@utoledo.edu",
       "@id": "https://orcid.org/0000-0001-6921-7150"
@@ -59,10 +56,7 @@
   "funder": [
     {
       "@type": "Person",
-      "givenName": [
-        "Robert",
-        "Erne"
-      ],
+      "givenName": ["Robert", "Erne"],
       "familyName": "McCullumsmith",
       "email": "Robert.McCullumsmith@utoledo.edu",
       "@id": "https://orcid.org/0000-0001-6921-7150"
@@ -71,10 +65,7 @@
   "maintainer": [
     {
       "@type": "Person",
-      "givenName": [
-        "Ali",
-        "Sajid"
-      ],
+      "givenName": ["Ali", "Sajid"],
       "familyName": "Imami",
       "email": "Ali.Sajid.Imami@gmail.com",
       "@id": "https://orcid.org/0000-0003-3684-3539"
@@ -140,6 +131,18 @@
         "url": "https://cran.r-project.org"
       },
       "sameAs": "https://CRAN.R-project.org/package=devtools"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "identifier": "ggplot2",
+      "name": "ggplot2",
+      "provider": {
+        "@id": "https://cran.r-project.org",
+        "@type": "Organization",
+        "name": "Comprehensive R Archive Network (CRAN)",
+        "url": "https://cran.r-project.org"
+      },
+      "sameAs": "https://CRAN.R-project.org/package=ggplot2"
     },
     {
       "@type": "SoftwareApplication",
@@ -213,6 +216,18 @@
         "url": "https://cran.r-project.org"
       },
       "sameAs": "https://CRAN.R-project.org/package=testthat"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "identifier": "tidyr",
+      "name": "tidyr",
+      "provider": {
+        "@id": "https://cran.r-project.org",
+        "@type": "Organization",
+        "name": "Comprehensive R Archive Network (CRAN)",
+        "url": "https://cran.r-project.org"
+      },
+      "sameAs": "https://CRAN.R-project.org/package=tidyr"
     },
     {
       "@type": "SoftwareApplication",
@@ -387,23 +402,10 @@
   },
   "applicationCategory": "Genomics",
   "isPartOf": "https://bioconductor.org",
-  "keywords": [
-    "LINCS",
-    "iLINCS",
-    "drugrepurposing",
-    "drugdiscovery",
-    "transcriptomics",
-    "geneexpression",
-    "geneknockdown",
-    "geneoverexpression",
-    "chemicalperturbagen",
-    "drugfindR"
-  ],
-  "fileSize": "3837.697KB",
+  "keywords": ["LINCS", "iLINCS", "drugrepurposing", "drugdiscovery", "transcriptomics", "geneexpression", "geneknockdown", "geneoverexpression", "chemicalperturbagen", "drugfindR", "r", "ilincs", "bioinformatics", "bioinformatics-pipeline"],
+  "fileSize": "3802.296KB",
   "releaseNotes": "https://github.com/CogDisResLab/drugfindR/blob/main/NEWS.md",
-  "contIntegration": [
-    "https://github.com/CogDisResLab/drugfindR/actions/workflows/rworkflows.yml",
-    "https://app.codecov.io/gh/CogDisResLab/drugfindR?branch=devel"
-  ],
+  "readme": "https://github.com/CogDisResLab/drugfindR/blob/devel/README.md",
+  "contIntegration": ["https://github.com/CogDisResLab/drugfindR/actions/workflows/rworkflows.yml", "https://app.codecov.io/gh/CogDisResLab/drugfindR?branch=devel"],
   "developmentStatus": "https://lifecycle.r-lib.org/articles/stages.html#experimental"
 }
