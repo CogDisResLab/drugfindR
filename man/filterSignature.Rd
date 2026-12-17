@@ -17,11 +17,13 @@ or "any" (both up- and down-regulated genes). Defaults to "any".}
 
 \item{threshold}{Numeric value or vector specifying the log fold-change threshold(s).
 Can be:
-* A single positive value: Creates symmetric thresholds (\eqn{\pm threshold})
-* A vector of two values: First value is the down-regulated threshold,
+\itemize{
+\item A single positive value: Creates symmetric thresholds (\eqn{\pm threshold})
+\item A vector of two values: First value is the down-regulated threshold,
 second value is the up-regulated threshold
 Cannot be specified together with \code{prop}. One of \code{threshold} or
-\code{prop} must be provided.}
+\code{prop} must be provided.
+}}
 
 \item{prop}{Numeric value between 0 and 1 specifying the proportion of genes
 to select from the top and bottom of the expression distribution. For example,

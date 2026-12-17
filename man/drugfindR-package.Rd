@@ -96,6 +96,7 @@ Useful links:
 
 Authors:
 \itemize{
+  \item Ali Sajid Imami \email{Ali.Sajid.Imami@gmail.com} (\href{https://orcid.org/0000-0003-3684-3539}{ORCID})
   \item Smita Sahay \email{Smita.Sahay@rockets.utoledo.edu} (\href{https://orcid.org/0009-0003-4377-8963}{ORCID})
   \item Justin Fortune Creeden \email{Justin.Creeden@rockets.utoledo.edu} (\href{https://orcid.org/0000-0003-3123-8401}{ORCID})
 }

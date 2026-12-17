@@ -18,9 +18,11 @@ Must have a column named "Value_LogDiffExp" containing log fold-change values.}
 
 \item{direction}{Character string specifying the filtering direction.
 Must be one of:
-* "up": Keep only up-regulated genes (logFC >= upThreshold)
-* "down": Keep only down-regulated genes (logFC <= downThreshold)
-* "any": Keep both up- and down-regulated genes (logFC >= upThreshold OR logFC <= downThreshold)}
+\itemize{
+\item "up": Keep only up-regulated genes (logFC >= upThreshold)
+\item "down": Keep only down-regulated genes (logFC <= downThreshold)
+\item "any": Keep both up- and down-regulated genes (logFC >= upThreshold OR logFC <= downThreshold)
+}}
 }
 \value{
 A tibble containing the filtered signature data with the same structure
