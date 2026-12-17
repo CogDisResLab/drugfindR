@@ -20,9 +20,11 @@ Use \code{\link[=prepareSignature]{prepareSignature()}} to ensure proper formatt
 
 \item{ilincsLibrary}{Character string specifying the iLINCS library to search.
 Must be one of:
-* \code{"CP"}: Chemical Perturbagen library (default)
-* \code{"KD"}: Knockdown library
-* \code{"OE"}: Overexpression library}
+\itemize{
+\item \code{"CP"}: Chemical Perturbagen library (default)
+\item \code{"KD"}: Knockdown library
+\item \code{"OE"}: Overexpression library
+}}
 }
 \value{
 A data structure containing concordant signatures. The return type
