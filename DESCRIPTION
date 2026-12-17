@@ -35,7 +35,6 @@ URL: https://github.com/CogDisResLab/drugfindR, https://cogdisreslab.github.io/d
 BugReports: https://github.com/CogDisResLab/drugfindR/issues
 LazyData: false
 Roxygen: list(markdown = TRUE)
-RoxygenNote: 7.3.3
 biocViews: FunctionalPrediction, DifferentialExpression, GeneSetEnrichment, SingleCell, Network
 Imports:
     tibble,
@@ -58,12 +57,14 @@ Suggests:
     biocthis,
     codemetar,
     devtools,
+    ggplot2,
     here,
     httptest2,
     jsonlite,
     knitr,
     rmarkdown,
     testthat (>= 3.0.0),
+    tidyr,
     tidyverse,
     usethis
 Config/testthat/edition: 3
@@ -84,3 +85,4 @@ Collate:
     'prepareSignature.R'
     'investigateSignature.R'
     'investigateTarget.R'
+Config/roxygen2/version: 8.1.2
