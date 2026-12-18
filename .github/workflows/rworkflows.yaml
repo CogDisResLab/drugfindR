@@ -42,7 +42,7 @@ jobs:
             bioc: devel
             r: auto
     steps:
-      - uses: neurogenomics/rworkflows@6aaf49348859a96eea744b1907b1fe850e3ead5e # master
+      - uses: neurogenomics/rworkflows@1d7cb100bdaf8c27dc2f3969cf87f6bce93f7eb6 # master
         with:
           run_bioccheck: ${{ true }}
           run_rcmdcheck: ${{ true }}
