@@ -759,7 +759,7 @@ sessionInfo()
 #> 
 #> other attached packages:
 #> [1] tidyr_1.3.2      ggplot2_4.0.5    readr_2.2.0      dplyr_1.2.1     
-#> [5] drugfindR_1.0.0  BiocStyle_2.40.0
+#> [5] drugfindR_1.2.0  BiocStyle_2.40.0
 #> 
 #> loaded via a namespace (and not attached):
 #>  [1] utf8_1.2.6          sass_0.5.0          generics_0.1.4     
