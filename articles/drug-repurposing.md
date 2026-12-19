@@ -758,8 +758,8 @@ sessionInfo()
 #> [1] stats     graphics  grDevices utils     datasets  methods   base     
 #> 
 #> other attached packages:
-#> [1] tidyr_1.3.2      ggplot2_4.0.5    readr_2.2.0      dplyr_1.2.1     
-#> [5] drugfindR_1.2.0  BiocStyle_2.40.0
+#> [1] tidyr_1.3.2         ggplot2_4.0.5       readr_2.2.0        
+#> [4] dplyr_1.2.1         drugfindR_0.99.2534 BiocStyle_2.40.0   
 #> 
 #> loaded via a namespace (and not attached):
 #>  [1] utf8_1.2.6          sass_0.5.0          generics_0.1.4     
@@ -779,7 +779,7 @@ sessionInfo()
 #> [43] vroom_1.7.1         ragg_1.6.0          pkgconfig_2.0.3    
 #> [46] desc_1.4.3          pkgdown_2.2.1       pillar_1.11.1      
 #> [49] bslib_0.12.0        gtable_0.3.6        glue_1.8.1         
-#> [52] systemfonts_1.3.6   xfun_0.63           tibble_3.3.1       
+#> [52] systemfonts_1.3.6   xfun_0.64           tibble_3.3.1       
 #> [55] tidyselect_1.2.1    knitr_1.52          farver_2.1.2       
 #> [58] htmltools_0.5.9     labeling_0.4.3      rmarkdown_2.32     
 #> [61] compiler_4.6.2      S7_1.0.1
